@@ -2,7 +2,7 @@
 **Examen práctico de Computación en la Nube · Opción B**  
 Carlos David Cruz Romero · Universidad Tecnológica de Honduras · Ing. Asalia Zavala
 
-**Aplicación pública en Streamlit Community Cloud:** [https://appdesk-ai-examen-nqytpwxufblqvgccno25uw.streamlit.app/](https://appdesk-ai-examen-nqytpwxufblqvgccno25uw.streamlit.app/)
+**Aplicación pública en Streamlit Community Cloud:** [https://appdesk-ai-examen-tavjvpoeug6kzbcugpsgxg.streamlit.app/](https://appdesk-ai-examen-tavjvpoeug6kzbcugpsgxg.streamlit.app/)
 
 ## Servicio
 El agente pega un ticket bancario en inglés. La app predice su departamento, sugiere una prioridad y ofrece un borrador en inglés para copiar y revisar. Las consultas de seguridad reciben prioridad alta. Si la puntuación máxima es inferior al 65 %, la interfaz solicita revisión humana. Ese umbral es una regla operativa. Las consultas fuera de alcance también pueden obtener puntuaciones altas.
